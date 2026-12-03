@@ -1,0 +1,9 @@
+{
+  "name": "MoonlightPDF",
+  "short_name": "MoonlightPDF",
+  "description": "Privacy-first PDF toolkit that runs entirely in your browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0ea5e9"
+}
