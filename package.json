@@ -7,20 +7,20 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
     "typescript": "~5.9.3",
     "vite": "^8.0.16"
   },
   "dependencies": {
+    "@neslinesli93/qpdf-wasm": "^0.3.1",
     "i18next": "^25.8.13",
     "jszip": "^3.10.1",
     "lucide": "^0.575.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.4.299",
-    "tailwindcss": "^4.1.14",
     "tesseract.js": "^7.0.0"
   }
 }
